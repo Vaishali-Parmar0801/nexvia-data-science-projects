@@ -1,0 +1,4 @@
+policy,fill_rate_percent,stockout_days_percent,lost_units_yr,holding_cost_yr,ordering_cost_yr,lost_profit_yr
+Old rule,96.2866,2.9641,28727.8013,15356.7365,59480.5404,30928.8253
+New 95%,98.6505,0.668,10440.0629,12826.0642,28971.6745,11294.1788
+New 99%,99.1777,0.4404,6361.569,12953.3726,38863.014,6958.4237
