@@ -294,7 +294,6 @@ FROM credit.application_train;
 --
 -- Idea: a history table has MANY rows per person. First we turn it into
 -- ONE row per person (GROUP BY). Then we join it to the applicants.
--- You can run the whole file at once.
 -- =====================================================================
 
 -- 3.1 Bureau: how many loans does each person have with other lenders?
