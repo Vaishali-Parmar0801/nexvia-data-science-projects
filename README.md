@@ -7,7 +7,7 @@ Two data science projects in one repository, with one portal to try them both.
 | [**DemandPulse** (B4-DS-01)](B4-DS-01/README.md) | How much should each store order, and when? | Days with an empty shelf fall from 2.96% to **0.67%**, at about half the cost |
 | [**CreditLens** (B4-DS-02)](B4-DS-02/README.md) | Can past payments show who will repay a loan? | Past behaviour makes the scorecard stronger for people with a thin credit file: Gini 40.1% → **44.5%** |
 
-**Live portal:** the link will be added after deployment.
+**Live portal:** https://nexvia-data-science-projects-portal.vercel.app
 
 The results are honest about their limits. The costs in DemandPulse are assumptions. The loan policy in CreditLens does not pass the fairness check for age, so it must not be used on real customers.
 

@@ -1,5 +1,7 @@
 # Nexvia data science portal
 
+**Live:** https://nexvia-data-science-projects-portal.vercel.app
+
 One website for two projects:
 
 - **DemandPulse (B4-DS-01):** demand forecast, what-if scenarios and purchase orders for 10 Walmart stores
