@@ -1,0 +1,65 @@
+{
+ "gini": {
+  "all_basic": 45.480438857443595,
+  "all_full": 47.78491881375659,
+  "thin_basic": 40.11753864059378,
+  "thin_full": 44.46239004808397
+ },
+ "score_range": [
+  466.75274413733393,
+  567.9489999171853,
+  655.7324785975793
+ ],
+ "risk_groups": {
+  "predicted": [
+   1.364,
+   2.333,
+   3.172,
+   4.072,
+   5.133,
+   6.429,
+   8.08,
+   10.414,
+   14.237,
+   25.218
+  ],
+  "actual": [
+   1.355,
+   2.732,
+   3.154,
+   4.0,
+   4.737,
+   6.146,
+   7.877,
+   11.039,
+   14.883,
+   24.81
+  ]
+ },
+ "effect_percent": {
+  "EXT_SOURCE_1": 12.222015964706548,
+  "EXT_SOURCE_2": 24.47867624169871,
+  "EXT_SOURCE_3": 22.824642497100292,
+  "DAYS_EMPLOYED": 12.111401113452045,
+  "AMT_CREDIT": 1.518846671024901,
+  "BUREAU_DEBT_MEAN": 5.97820841404953,
+  "INST_LATE_RATE": 5.30279890610397,
+  "INST_DAYS_LATE_MEAN": 2.3740126752535513,
+  "INST_PARTLY_PAID_RATE": 2.2469134486666515,
+  "PREV_REFUSED_RATE": 6.292153840140504,
+  "CARD_UTILISATION": 4.650330227803294
+ },
+ "behaviour_signals": [
+  "INST_LATE_RATE",
+  "INST_DAYS_LATE_MEAN",
+  "INST_PARTLY_PAID_RATE",
+  "PREV_REFUSED_RATE",
+  "CARD_UTILISATION",
+  "POS_EVER_LATE"
+ ],
+ "check": {
+  "applicants_checked": 92254,
+  "largest_risk_difference": 6.661338147750939e-16,
+  "largest_score_difference": 0.0
+ }
+}
