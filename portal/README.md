@@ -91,6 +91,10 @@ The tests check that the portal gives the same numbers as the notebooks: stock r
 3. Set **Root Directory** to `portal`.
 4. Click **Deploy**.
 
+## Use of AI
+
+I built this portal with the help of Claude, an AI assistant: the website, the API, the tests and the documents. It shows the results of my own analysis in the two notebooks. Full list: [Use of AI](../README.md#use-of-ai).
+
 ## Limits
 
 - The forecast covers 25 April to 22 May 2016. It is not a live forecast.

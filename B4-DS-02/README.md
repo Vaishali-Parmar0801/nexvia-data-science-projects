@@ -83,6 +83,10 @@ The Kaggle files are not in this repository, because they are over GitHub's 100 
 - **A simple scorecard, not a complex model.** A bank must explain every decision. With points, anyone can see where a score comes from.
 - **A small table in the API.** The API reads the finished scorecard from a small file, so it does not need the machine learning libraries. It gives the same scores as the original (see [test results](docs/test-results.md)).
 
+## Use of AI
+
+The notebook and the SQL file are my own work. I used Claude, an AI assistant, to review them and to help with the portal, the export script, the documents and the demo video script. Full list: [Use of AI](../README.md#use-of-ai).
+
 ## Limits
 
 - The results show links, not causes. Late payment does not prove that a person will default again.

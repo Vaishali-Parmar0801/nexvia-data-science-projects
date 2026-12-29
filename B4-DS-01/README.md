@@ -78,6 +78,10 @@ The Kaggle files are not in this repository, because they are over GitHub's 100 
 - **A sample of 140 products.** We took 20 products from each of the 7 departments, so the notebook runs on a normal laptop.
 - **Assumed costs.** M5 has no costs, delivery times or box sizes. Our values are in [data and API](docs/data-and-api.md#assumptions).
 
+## Use of AI
+
+The notebook and the SQL file are my own work. I used Claude, an AI assistant, to review them and to help with the portal, the export script, the documents and the demo video script. Full list: [Use of AI](../README.md#use-of-ai).
+
 ## Limits
 
 - The sample has only 5% of all units, and Wisconsin has too little weight in it.

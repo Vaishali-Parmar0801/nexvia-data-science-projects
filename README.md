@@ -50,6 +50,18 @@ You need Python 3.12 or newer and Node.js 22 or newer. You do **not** need the K
 
 Python, pandas, StatsForecast, HierarchicalForecast, scikit-learn, OptBinning, Fairlearn, SHAP, PostgreSQL, FastAPI, React and Vercel.
 
+## Use of AI
+
+I used **Claude**, an AI assistant from Anthropic, as a supporting tool.
+
+| Part | Who did it |
+|---|---|
+| Data analysis: both Python notebooks and both SQL files | My own work. Claude reviewed them and suggested small corrections |
+| Slides | My own work. Claude reviewed them and suggested small changes to the text |
+| Portal: website, API, automatic tests and the two export scripts in `scripts/` | Built with Claude, from the results of my analysis |
+| Documents: README files, architecture, data and API, test results, portal guide | Written with Claude |
+| Demo video scripts | Drafted with Claude |
+
 ## Data
 
 The data is public, from two Kaggle competitions: [M5 Forecasting - Accuracy](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data) and [Home Credit Default Risk](https://www.kaggle.com/competitions/home-credit-default-risk/data). The original files are not in this repository, because they are too big for GitHub and belong to their owners.
